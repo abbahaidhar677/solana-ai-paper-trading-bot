@@ -1,5 +1,5 @@
 {
-    "balance": 882.5840756943129,
+    "balance": 843.146683835648,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -72,6 +72,43 @@
             "action": "BUY",
             "price": 0.0002363,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-23T23:28:06.478278+00:00",
+            "symbol": "PLEDGY",
+            "action": "SELL",
+            "price": 0.0001417,
+            "amount": 17.9367,
+            "profit": -7.0633
+        },
+        {
+            "time": "2026-12-23T23:28:06.588986+00:00",
+            "symbol": "QBTC",
+            "action": "SELL",
+            "price": 0.0001666,
+            "amount": 17.6259,
+            "profit": -7.3741
+        },
+        {
+            "time": "2026-12-23T23:28:09.380138+00:00",
+            "symbol": "XMAS",
+            "action": "BUY",
+            "price": 0.0001559,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-23T23:28:10.146288+00:00",
+            "symbol": "PLEDGY",
+            "action": "BUY",
+            "price": 0.0001417,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-23T23:28:12.227821+00:00",
+            "symbol": "QBTC",
+            "action": "BUY",
+            "price": 0.0001666,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -81,24 +118,30 @@
             "quantity": 100644.1223832528,
             "invested": 25.0
         },
-        "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ": {
-            "symbol": "PLEDGY",
-            "entry_price": 0.0001975,
-            "quantity": 126582.27848101266,
-            "invested": 25.0
-        },
         "92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh": {
             "symbol": "SINGULARITY",
             "entry_price": 0.0003104,
             "quantity": 80541.23711340207,
             "invested": 25.0
         },
+        "8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump": {
+            "symbol": "XMAS",
+            "entry_price": 0.0001559,
+            "quantity": 160359.2046183451,
+            "invested": 25.0
+        },
+        "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ": {
+            "symbol": "PLEDGY",
+            "entry_price": 0.0001417,
+            "quantity": 176429.0755116443,
+            "invested": 25.0
+        },
         "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump": {
             "symbol": "QBTC",
-            "entry_price": 0.0002363,
-            "quantity": 105797.71476936099,
+            "entry_price": 0.0001666,
+            "quantity": 150060.02400960383,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-23T22:55:14.088571+00:00"
+    "last_scan": "2026-12-23T23:28:13.216836+00:00"
 }
