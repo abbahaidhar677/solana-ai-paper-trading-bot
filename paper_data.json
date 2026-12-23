@@ -1,5 +1,5 @@
 {
-    "balance": 939.4574697611197,
+    "balance": 882.5840756943129,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -43,6 +43,35 @@
             "action": "BUY",
             "price": 0.0004281,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-23T22:55:07.378325+00:00",
+            "symbol": "SINGULARITY",
+            "action": "SELL",
+            "price": 0.0003104,
+            "amount": 18.1266,
+            "profit": -6.8734
+        },
+        {
+            "time": "2026-12-23T22:55:08.360308+00:00",
+            "symbol": "PLEDGY",
+            "action": "BUY",
+            "price": 0.0001975,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-23T22:55:09.962351+00:00",
+            "symbol": "SINGULARITY",
+            "action": "BUY",
+            "price": 0.0003104,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-23T22:55:10.761989+00:00",
+            "symbol": "QBTC",
+            "action": "BUY",
+            "price": 0.0002363,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -52,12 +81,24 @@
             "quantity": 100644.1223832528,
             "invested": 25.0
         },
+        "E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ": {
+            "symbol": "PLEDGY",
+            "entry_price": 0.0001975,
+            "quantity": 126582.27848101266,
+            "invested": 25.0
+        },
         "92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh": {
             "symbol": "SINGULARITY",
-            "entry_price": 0.0004281,
-            "quantity": 58397.5706610605,
+            "entry_price": 0.0003104,
+            "quantity": 80541.23711340207,
+            "invested": 25.0
+        },
+        "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump": {
+            "symbol": "QBTC",
+            "entry_price": 0.0002363,
+            "quantity": 105797.71476936099,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-23T22:28:53.944511+00:00"
+    "last_scan": "2026-12-23T22:55:14.088571+00:00"
 }
