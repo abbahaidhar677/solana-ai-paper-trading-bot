@@ -223,4 +223,34 @@ st.divider()
 st.caption(
     "SOLANA AI PAPER TRADING BOT | "
     "Simulation only — Real trading disabled."
-)
+)st.divider()
+
+st.subheader("📈 Trading Performance")
+
+sell_trades = [
+    trade for trade in trades
+    if trade.get("action") == "SELL"
+]
+
+if sell_trades:
+    cumulative_profit = 0.0
+    performance = []
+
+    for trade in sell_trades:
+        cumulative_profit += float(
+            trade.get("profit", 0) or 0
+        )
+        performance.append(cumulative_profit)
+
+    st.line_chart({
+        "Realized P/L ($)": performance
+    })
+
+    st.metric(
+        "Cumulative Realized P/L",
+        f"${cumulative_profit:,.2f}"
+    )
+else:
+    st.info("Waiting for completed trades.")
+
+st.caption("Performance data from actual paper trading history.")
