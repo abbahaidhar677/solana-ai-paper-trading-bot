@@ -1,0 +1,16 @@
+
+{
+  "mode": "paper",
+  "network": "solana",
+  "initial_balance": 1000,
+  "trade_amount": 25,
+  "take_profit_percent": 15,
+  "stop_loss_percent": 8,
+  "minimum_liquidity_usd": 10000,
+  "minimum_volume_24h_usd": 10000,
+  "max_tokens_per_scan": 30,
+  "scan_interval_seconds": 60,
+  "allow_new_tokens": true,
+  "allow_existing_tokens": true,
+  "real_trading": false
+}
