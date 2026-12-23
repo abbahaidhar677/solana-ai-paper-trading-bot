@@ -8,15 +8,40 @@ from datetime import datetime, timezone
 DATA_FILE = "paper_data.json"
 INITIAL_BALANCE = 1000.0
 TRADE_AMOUNT = 25.0
-SCAN_INTERVAL = 60
+
+MIN_LIQUIDITY_BUY = 25000.0
+MIN_VOLUME_BUY = 10000.0
+TAKE_PROFIT = 15.0
+STOP_LOSS = -8.0
+MAX_TOKENS_PER_SCAN = 30
 
 DEXSCREENER_API = "https://api.dexscreener.com/token-profiles/latest/v1"
+
+
+def now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def number(value, default=0.0):
+    try:
+        result = float(value)
+        if result != result or abs(result) == float("inf"):
+            return default
+        return result
+    except (ValueError, TypeError):
+        return default
 
 
 def load_data():
     if os.path.exists(DATA_FILE):
         with open(DATA_FILE, "r") as file:
-            return json.load(file)
+            data = json.load(file)
+
+        data.setdefault("balance", INITIAL_BALANCE)
+        data.setdefault("trades", [])
+        data.setdefault("positions", {})
+        data.setdefault("last_scan", None)
+        return data
 
     return {
         "balance": INITIAL_BALANCE,
@@ -27,23 +52,47 @@ def load_data():
 
 
 def save_data(data):
-    with open(DATA_FILE, "w") as file:
+    temp_file = DATA_FILE + ".tmp"
+
+    with open(temp_file, "w") as file:
         json.dump(data, file, indent=4)
+
+    os.replace(temp_file, DATA_FILE)
 
 
 def get_tokens():
     try:
-        response = requests.get(DEXSCREENER_API, timeout=20)
+        response = requests.get(
+            DEXSCREENER_API,
+            timeout=20
+        )
         response.raise_for_status()
 
         tokens = response.json()
-        return [
-            token for token in tokens
-            if token.get("chainId") == "solana"
-            and token.get("tokenAddress")
-        ]
 
-    except requests.RequestException as error:
+        if not isinstance(tokens, list):
+            return []
+
+        found = []
+        seen = set()
+
+        for token in tokens:
+            if not isinstance(token, dict):
+                continue
+
+            address = token.get("tokenAddress")
+
+            if (
+                token.get("chainId") == "solana"
+                and address
+                and address not in seen
+            ):
+                found.append(token)
+                seen.add(address)
+
+        return found
+
+    except (requests.RequestException, ValueError) as error:
         print("Market connection error:", error)
         return []
 
@@ -56,11 +105,12 @@ def analyze_token(address):
         response.raise_for_status()
 
         pairs = response.json().get("pairs") or []
+
         pairs = [
             pair for pair in pairs
-            if pair.get("chainId") == "solana"
-            and pair.get("priceUsd")
-            and pair.get("liquidity", {}).get("usd", 0) >= 10000
+            if isinstance(pair, dict)
+            and pair.get("chainId") == "solana"
+            and number(pair.get("priceUsd")) > 0
         ]
 
         if not pairs:
@@ -68,20 +118,28 @@ def analyze_token(address):
 
         pair = max(
             pairs,
-            key=lambda item: item.get("liquidity", {}).get("usd", 0)
+            key=lambda item: number(
+                item.get("liquidity", {}).get("usd")
+            )
         )
 
-        price = float(pair["priceUsd"])
-        liquidity = float(pair["liquidity"]["usd"])
-        volume = float(pair.get("volume", {}).get("h24", 0))
-        change = float(pair.get("priceChange", {}).get("h24", 0))
+        price = number(pair.get("priceUsd"))
+        liquidity = number(
+            pair.get("liquidity", {}).get("usd")
+        )
+        volume = number(
+            pair.get("volume", {}).get("h24")
+        )
+        change = number(
+            pair.get("priceChange", {}).get("h24")
+        )
 
         score = 0
 
-        if liquidity >= 25000:
+        if liquidity >= MIN_LIQUIDITY_BUY:
             score += 2
 
-        if volume >= 10000:
+        if volume >= MIN_VOLUME_BUY:
             score += 2
 
         if change > 0:
@@ -89,7 +147,9 @@ def analyze_token(address):
 
         return {
             "address": address,
-            "symbol": pair.get("baseToken", {}).get("symbol", "UNKNOWN"),
+            "symbol": pair.get("baseToken", {}).get(
+                "symbol", "UNKNOWN"
+            ),
             "price": price,
             "liquidity": liquidity,
             "volume": volume,
@@ -97,7 +157,12 @@ def analyze_token(address):
             "score": score
         }
 
-    except (requests.RequestException, ValueError, TypeError):
+    except (
+        requests.RequestException,
+        ValueError,
+        TypeError,
+        AttributeError
+    ):
         return None
 
 
@@ -108,6 +173,18 @@ def buy_token(data, token):
         return
 
     if data["balance"] < TRADE_AMOUNT:
+        return
+
+    if token["price"] <= 0:
+        return
+
+    if token["liquidity"] < MIN_LIQUIDITY_BUY:
+        return
+
+    if token["volume"] < MIN_VOLUME_BUY:
+        return
+
+    if token["score"] < 4:
         return
 
     quantity = TRADE_AMOUNT / token["price"]
@@ -122,7 +199,7 @@ def buy_token(data, token):
     }
 
     data["trades"].append({
-        "time": datetime.now(timezone.utc).isoformat(),
+        "time": now(),
         "symbol": token["symbol"],
         "action": "BUY",
         "price": token["price"],
@@ -137,29 +214,46 @@ def check_positions(data):
         token = analyze_token(address)
 
         if not token:
+            print("Price unavailable:", address)
             continue
 
         position = data["positions"][address]
-        entry = position["entry_price"]
+
+        entry = number(position.get("entry_price"))
+        quantity = number(position.get("quantity"))
+        invested = number(position.get("invested"))
+
+        if entry <= 0 or quantity <= 0:
+            continue
+
         change = ((token["price"] - entry) / entry) * 100
 
-        if change >= 15 or change <= -8:
-            value = position["quantity"] * token["price"]
-            profit = value - position["invested"]
+        print(
+            "POSITION:", position["symbol"],
+            "| P/L:", round(change, 2), "%"
+        )
+
+        if change >= TAKE_PROFIT or change <= STOP_LOSS:
+            value = quantity * token["price"]
+            profit = value - invested
 
             data["balance"] += value
 
             data["trades"].append({
-                "time": datetime.now(timezone.utc).isoformat(),
+                "time": now(),
                 "symbol": position["symbol"],
                 "action": "SELL",
                 "price": token["price"],
+                "amount": round(value, 4),
                 "profit": round(profit, 4)
             })
 
             del data["positions"][address]
 
-            print("PAPER SELL:", token["symbol"], "P/L:", round(profit, 2))
+            print(
+                "PAPER SELL:", token["symbol"],
+                "| P/L:", round(profit, 2)
+            )
 
 
 def run_once():
@@ -168,16 +262,24 @@ def run_once():
     print("\n================================")
     print(" SOLANA AI PAPER TRADING BOT")
     print("================================")
+    print("MODE: PAPER TRADING ONLY")
     print("Balance:", round(data["balance"], 2))
     print("Open positions:", len(data["positions"]))
 
+    # Check existing positions first
     check_positions(data)
 
+    # Discover Solana tokens
     tokens = get_tokens()
+
     print("Solana tokens discovered:", len(tokens))
 
-    for item in tokens[:30]:
+    for item in tokens[:MAX_TOKENS_PER_SCAN]:
         address = item["tokenAddress"]
+
+        if address in data["positions"]:
+            continue
+
         token = analyze_token(address)
 
         if not token:
@@ -186,6 +288,8 @@ def run_once():
         print(
             token["symbol"],
             "| Score:", token["score"],
+            "| Liquidity:", round(token["liquidity"], 2),
+            "| Volume:", round(token["volume"], 2),
             "| Change:", token["change"], "%"
         )
 
@@ -194,11 +298,14 @@ def run_once():
 
         time.sleep(0.2)
 
-    data["last_scan"] = datetime.now(timezone.utc).isoformat()
+    data["last_scan"] = now()
+
     save_data(data)
 
-    print("Scan completed.")
+    print("\nScan completed.")
     print("Balance:", round(data["balance"], 2))
+    print("Open positions:", len(data["positions"]))
+    print("Total trades:", len(data["trades"]))
 
 
 if __name__ == "__main__":
