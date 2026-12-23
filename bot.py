@@ -14,7 +14,8 @@ MIN_VOLUME_BUY = 10000.0
 TAKE_PROFIT = 15.0
 STOP_LOSS = -8.0
 MAX_TOKENS_PER_SCAN = 30
-
+MAX_OPEN_POSITIONS = 5
+COOLDOWN_MINUTES = 60
 DEXSCREENER_API = "https://api.dexscreener.com/token-profiles/latest/v1"
 
 
