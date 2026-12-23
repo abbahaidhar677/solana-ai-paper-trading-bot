@@ -1,7 +1,21 @@
-
 {
-  "balance": 1000.0,
-  "trades": [],
-  "positions": {},
-  "last_scan": null
+    "balance": 975.0,
+    "trades": [
+        {
+            "time": "2026-12-23T21:54:22.182709+00:00",
+            "symbol": "ELONIUS",
+            "action": "BUY",
+            "price": 0.0003977,
+            "amount": 25.0
+        }
+    ],
+    "positions": {
+        "BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump": {
+            "symbol": "ELONIUS",
+            "entry_price": 0.0003977,
+            "quantity": 62861.453356801605,
+            "invested": 25.0
+        }
+    },
+    "last_scan": "2026-12-23T21:54:23.026253+00:00"
 }
