@@ -25,6 +25,22 @@ st.markdown("""
     border: 1px solid #263750;
     border-radius: 14px;
 }
+[data-testid="stMetricLabel"] {
+    color: #ffffff !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #00e59b !important;
+}
+
+[data-testid="stMetricDelta"] {
+    color: #00e59b !important;
+}
+
+[data-testid="stMetric"] p {
+    color: #ffffff !important;
+}
+
 h1, h2, h3 {
     color: #ffffff;
 }
