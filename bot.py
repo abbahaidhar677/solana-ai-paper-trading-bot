@@ -3,7 +3,7 @@ import json
 import os
 import time
 import requests
-from datetime import datetime, timezone
+from datetime import datetime, timezone,timedelta
 
 DATA_FILE = "paper_data.json"
 INITIAL_BALANCE = 1000.0
