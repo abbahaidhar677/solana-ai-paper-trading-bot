@@ -169,10 +169,22 @@ def analyze_token(address):
 
 def buy_token(data, token):
     address = token["address"]
-
+    if len(data["positions"]) >= MAX_OPEN_POSITIONS:
+        return
+    
     if address in data["positions"]:
         return
+    cutoff = datetime.now(timezone.utc) - timedelta(minutes=COOLDOWN_MINUTES)
 
+    for trade in reversed(data["trades"]):
+        if trade.get("address") == address and trade.get("action") == "SELL":
+            try:
+                sold_at = datetime.fromisoformat(trade["time"])
+                if sold_at > cutoff:
+                    return
+            except (ValueError, TypeError, KeyError):
+                pass
+            break
     if data["balance"] < TRADE_AMOUNT:
         return
 
@@ -200,7 +212,7 @@ def buy_token(data, token):
     }
 
     data["trades"].append({
-        "time": now(),
+        "time": now(),"address": address,
         "symbol": token["symbol"],
         "action": "BUY",
         "price": token["price"],
@@ -242,7 +254,7 @@ def check_positions(data):
 
             data["trades"].append({
                 "time": now(),
-                "symbol": position["symbol"],
+                "symbol": position["symbol"],"address": address,
                 "action": "SELL",
                 "price": token["price"],
                 "amount": round(value, 4),
