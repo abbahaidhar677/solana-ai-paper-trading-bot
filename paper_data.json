@@ -1,5 +1,5 @@
 {
-    "balance": 912.0292356285895,
+    "balance": 904.6491212423158,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -423,6 +423,23 @@
             "action": "BUY",
             "price": 0.0002273,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T11:49:04.454082+00:00",
+            "symbol": "GOAT",
+            "address": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
+            "action": "SELL",
+            "price": 0.0001602,
+            "amount": 17.6199,
+            "profit": -7.3801
+        },
+        {
+            "time": "2026-12-24T11:49:06.827512+00:00",
+            "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+            "symbol": "ZECT",
+            "action": "BUY",
+            "price": 0.0001311,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -432,12 +449,12 @@
             "quantity": 115848.00741427248,
             "invested": 25.0
         },
-        "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": {
-            "symbol": "GOAT",
-            "entry_price": 0.0002273,
-            "quantity": 109986.80158380994,
+        "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
+            "symbol": "ZECT",
+            "entry_price": 0.0001311,
+            "quantity": 190694.1266209001,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T11:04:53.211497+00:00"
+    "last_scan": "2026-12-24T11:49:09.325594+00:00"
 }
