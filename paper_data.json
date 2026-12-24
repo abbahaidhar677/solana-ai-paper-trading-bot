@@ -1,5 +1,5 @@
 {
-    "balance": 916.8623786269004,
+    "balance": 952.0342189816675,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -296,15 +296,17 @@
             "price": 0.0002933,
             "amount": 29.5308,
             "profit": 4.5308
+        },
+        {
+            "time": "2026-12-24T06:15:48.327956+00:00",
+            "symbol": "QSOLC",
+            "address": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
+            "action": "SELL",
+            "price": 0.0003807,
+            "amount": 35.1718,
+            "profit": 10.1718
         }
     ],
-    "positions": {
-        "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": {
-            "symbol": "QSOLC",
-            "entry_price": 0.0002706,
-            "quantity": 92387.28750923873,
-            "invested": 25.0
-        }
-    },
-    "last_scan": "2026-12-24T05:25:45.694734+00:00"
+    "positions": {},
+    "last_scan": "2026-12-24T06:15:54.074827+00:00"
 }
