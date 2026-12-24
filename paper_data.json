@@ -1,5 +1,5 @@
 {
-    "balance": 951.5873996337534,
+    "balance": 944.2331191237352,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -381,15 +381,32 @@
             "action": "BUY",
             "price": 0.0001098,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T10:13:52.700411+00:00",
+            "symbol": "ZECT",
+            "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+            "action": "SELL",
+            "price": 7.75e-05,
+            "amount": 17.6457,
+            "profit": -7.3543
+        },
+        {
+            "time": "2026-12-24T10:13:53.092560+00:00",
+            "address": "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH",
+            "symbol": "SPC",
+            "action": "BUY",
+            "price": 0.000103,
+            "amount": 25.0
         }
     ],
     "positions": {
-        "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
-            "symbol": "ZECT",
-            "entry_price": 0.0001098,
-            "quantity": 227686.70309653916,
+        "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH": {
+            "symbol": "SPC",
+            "entry_price": 0.000103,
+            "quantity": 242718.44660194175,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T09:22:34.609005+00:00"
+    "last_scan": "2026-12-24T10:13:58.213127+00:00"
 }
