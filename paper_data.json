@@ -1,5 +1,5 @@
 {
-    "balance": 923.2761235306454,
+    "balance": 911.1931763573367,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -449,15 +449,32 @@
             "price": 9.768e-05,
             "amount": 18.627,
             "profit": -6.373
+        },
+        {
+            "time": "2026-12-24T13:36:12.147669+00:00",
+            "symbol": "PAIR",
+            "address": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
+            "action": "SELL",
+            "price": 0.0001115,
+            "amount": 12.9171,
+            "profit": -12.0829
+        },
+        {
+            "time": "2026-12-24T13:36:14.170431+00:00",
+            "address": "3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump",
+            "symbol": "Honke",
+            "action": "BUY",
+            "price": 0.0002634,
+            "amount": 25.0
         }
     ],
     "positions": {
-        "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump": {
-            "symbol": "PAIR",
-            "entry_price": 0.0002158,
-            "quantity": 115848.00741427248,
+        "3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump": {
+            "symbol": "Honke",
+            "entry_price": 0.0002634,
+            "quantity": 94912.68033409263,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T12:30:48.031444+00:00"
+    "last_scan": "2026-12-24T13:36:16.293640+00:00"
 }
