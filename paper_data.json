@@ -1,5 +1,5 @@
 {
-    "balance": 821.7051872761798,
+    "balance": 822.1376563164275,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -583,6 +583,15 @@
             "action": "BUY",
             "price": 0.0001877,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T19:39:27.198147+00:00",
+            "symbol": "SA",
+            "address": "ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump",
+            "action": "SELL",
+            "price": 2.235e-06,
+            "amount": 0.4325,
+            "profit": -24.5675
         }
     ],
     "positions": {
@@ -604,12 +613,6 @@
             "quantity": 123578.84330202668,
             "invested": 25.0
         },
-        "ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump": {
-            "symbol": "SA",
-            "entry_price": 0.0001292,
-            "quantity": 193498.4520123839,
-            "invested": 25.0
-        },
         "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": {
             "symbol": "RUDOLPH",
             "entry_price": 0.0001877,
@@ -617,5 +620,5 @@
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T18:57:34.721280+00:00"
+    "last_scan": "2026-12-24T19:39:31.915987+00:00"
 }
