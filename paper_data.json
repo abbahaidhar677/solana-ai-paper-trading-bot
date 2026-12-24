@@ -1,5 +1,5 @@
 {
-    "balance": 949.4350472911399,
+    "balance": 1001.7539967781512,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -151,21 +151,26 @@
             "price": 0.0003166,
             "amount": 42.6685,
             "profit": 17.6685
+        },
+        {
+            "time": "2026-12-24T01:59:13.023969+00:00",
+            "symbol": "SINGULARITY",
+            "address": "92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh",
+            "action": "SELL",
+            "price": 0.0002574,
+            "amount": 20.7313,
+            "profit": -4.2687
+        },
+        {
+            "time": "2026-12-24T01:59:13.049220+00:00",
+            "symbol": "QBTC",
+            "address": "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump",
+            "action": "SELL",
+            "price": 0.0002105,
+            "amount": 31.5876,
+            "profit": 6.5876
         }
     ],
-    "positions": {
-        "92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh": {
-            "symbol": "SINGULARITY",
-            "entry_price": 0.0003104,
-            "quantity": 80541.23711340207,
-            "invested": 25.0
-        },
-        "FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump": {
-            "symbol": "QBTC",
-            "entry_price": 0.0001666,
-            "quantity": 150060.02400960383,
-            "invested": 25.0
-        }
-    },
-    "last_scan": "2026-12-24T00:59:59.369874+00:00"
+    "positions": {},
+    "last_scan": "2026-12-24T01:59:17.925247+00:00"
 }
