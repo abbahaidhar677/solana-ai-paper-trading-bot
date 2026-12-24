@@ -1,5 +1,5 @@
 {
-    "balance": 817.2566409499876,
+    "balance": 860.359130372993,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -626,6 +626,32 @@
             "action": "BUY",
             "price": 0.000442,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T22:16:54.399035+00:00",
+            "symbol": "SI",
+            "address": "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump",
+            "action": "SELL",
+            "price": 0.0008348,
+            "amount": 37.6783,
+            "profit": 12.6783
+        },
+        {
+            "time": "2026-12-24T22:16:54.461865+00:00",
+            "symbol": "ONLYPUMP",
+            "address": "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump",
+            "action": "SELL",
+            "price": 0.0005379,
+            "amount": 30.4242,
+            "profit": 5.4242
+        },
+        {
+            "time": "2026-12-24T22:16:55.374613+00:00",
+            "address": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
+            "symbol": "SA",
+            "action": "BUY",
+            "price": 0.0002305,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -641,18 +667,12 @@
             "quantity": 26178.010471204187,
             "invested": 25.0
         },
-        "Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump": {
-            "symbol": "SI",
-            "entry_price": 0.0005539,
-            "quantity": 45134.500812421014,
-            "invested": 25.0
-        },
-        "6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump": {
-            "symbol": "ONLYPUMP",
-            "entry_price": 0.000442,
-            "quantity": 56561.08597285068,
+        "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": {
+            "symbol": "SA",
+            "entry_price": 0.0002305,
+            "quantity": 108459.86984815619,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T21:37:10.131996+00:00"
+    "last_scan": "2026-12-24T22:17:00.630874+00:00"
 }
