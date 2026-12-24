@@ -1,5 +1,5 @@
 {
-    "balance": 902.0342189816675,
+    "balance": 968.7075025047517,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -321,21 +321,55 @@
             "action": "BUY",
             "price": 0.0004804,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T08:31:57.930189+00:00",
+            "symbol": "QSOLC",
+            "address": "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump",
+            "action": "SELL",
+            "price": 0.001589,
+            "amount": 84.1275,
+            "profit": 59.1275
+        },
+        {
+            "time": "2026-12-24T08:31:57.988313+00:00",
+            "symbol": "KolMas",
+            "address": "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump",
+            "action": "SELL",
+            "price": 0.0006254,
+            "amount": 32.5458,
+            "profit": 7.5458
+        },
+        {
+            "time": "2026-12-24T08:31:58.856878+00:00",
+            "address": "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC",
+            "symbol": "SA",
+            "action": "BUY",
+            "price": 0.0001367,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T08:32:00.408745+00:00",
+            "address": "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump",
+            "symbol": "KEKIUS",
+            "action": "BUY",
+            "price": 0.0001809,
+            "amount": 25.0
         }
     ],
     "positions": {
-        "ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump": {
-            "symbol": "QSOLC",
-            "entry_price": 0.0004722,
-            "quantity": 52943.6679373147,
+        "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC": {
+            "symbol": "SA",
+            "entry_price": 0.0001367,
+            "quantity": 182882.22384784202,
             "invested": 25.0
         },
-        "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": {
-            "symbol": "KolMas",
-            "entry_price": 0.0004804,
-            "quantity": 52039.96669442132,
+        "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump": {
+            "symbol": "KEKIUS",
+            "entry_price": 0.0001809,
+            "quantity": 138197.89939192924,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T07:30:38.058271+00:00"
+    "last_scan": "2026-12-24T08:32:05.456058+00:00"
 }
