@@ -1,5 +1,5 @@
 {
-    "balance": 1001.7539967781512,
+    "balance": 951.7539967781512,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -169,8 +169,37 @@
             "price": 0.0002105,
             "amount": 31.5876,
             "profit": 6.5876
+        },
+        {
+            "time": "2026-12-24T02:48:42.792397+00:00",
+            "address": "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump",
+            "symbol": "LEAR",
+            "action": "BUY",
+            "price": 0.0006942,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T02:48:43.476323+00:00",
+            "address": "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump",
+            "symbol": "ZOLC",
+            "action": "BUY",
+            "price": 0.0004543,
+            "amount": 25.0
         }
     ],
-    "positions": {},
-    "last_scan": "2026-12-24T01:59:17.925247+00:00"
+    "positions": {
+        "6dC6bNpqqxgsdNPofHme2cCdfAsyu2P95x3pdHtApump": {
+            "symbol": "LEAR",
+            "entry_price": 0.0006942,
+            "quantity": 36012.676462114665,
+            "invested": 25.0
+        },
+        "E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump": {
+            "symbol": "ZOLC",
+            "entry_price": 0.0004543,
+            "quantity": 55029.7160466652,
+            "invested": 25.0
+        }
+    },
+    "last_scan": "2026-12-24T02:48:47.901366+00:00"
 }
