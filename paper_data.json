@@ -1,5 +1,5 @@
 {
-    "balance": 822.1376563164275,
+    "balance": 867.2566409499876,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -592,6 +592,24 @@
             "price": 2.235e-06,
             "amount": 0.4325,
             "profit": -24.5675
+        },
+        {
+            "time": "2026-12-24T20:20:52.510559+00:00",
+            "symbol": "Ultron",
+            "address": "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13",
+            "action": "SELL",
+            "price": 0.0002556,
+            "amount": 31.5868,
+            "profit": 6.5868
+        },
+        {
+            "time": "2026-12-24T20:20:52.568836+00:00",
+            "symbol": "RUDOLPH",
+            "address": "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump",
+            "action": "SELL",
+            "price": 0.0001016,
+            "amount": 13.5322,
+            "profit": -11.4678
         }
     ],
     "positions": {
@@ -606,19 +624,7 @@
             "entry_price": 0.000955,
             "quantity": 26178.010471204187,
             "invested": 25.0
-        },
-        "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": {
-            "symbol": "Ultron",
-            "entry_price": 0.0002023,
-            "quantity": 123578.84330202668,
-            "invested": 25.0
-        },
-        "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": {
-            "symbol": "RUDOLPH",
-            "entry_price": 0.0001877,
-            "quantity": 133191.26265316995,
-            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T19:39:31.915987+00:00"
+    "last_scan": "2026-12-24T20:20:58.349066+00:00"
 }
