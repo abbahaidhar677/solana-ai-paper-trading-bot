@@ -1,5 +1,5 @@
 {
-    "balance": 944.2331191237352,
+    "balance": 912.0292356285895,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -398,15 +398,46 @@
             "action": "BUY",
             "price": 0.000103,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T11:04:47.900091+00:00",
+            "symbol": "SPC",
+            "address": "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH",
+            "action": "SELL",
+            "price": 7.332e-05,
+            "amount": 17.7961,
+            "profit": -7.2039
+        },
+        {
+            "time": "2026-12-24T11:04:49.000421+00:00",
+            "address": "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump",
+            "symbol": "PAIR",
+            "action": "BUY",
+            "price": 0.0002158,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T11:04:51.023109+00:00",
+            "address": "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump",
+            "symbol": "GOAT",
+            "action": "BUY",
+            "price": 0.0002273,
+            "amount": 25.0
         }
     ],
     "positions": {
-        "6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH": {
-            "symbol": "SPC",
-            "entry_price": 0.000103,
-            "quantity": 242718.44660194175,
+        "efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump": {
+            "symbol": "PAIR",
+            "entry_price": 0.0002158,
+            "quantity": 115848.00741427248,
+            "invested": 25.0
+        },
+        "6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump": {
+            "symbol": "GOAT",
+            "entry_price": 0.0002273,
+            "quantity": 109986.80158380994,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T10:13:58.213127+00:00"
+    "last_scan": "2026-12-24T11:04:53.211497+00:00"
 }
