@@ -1,5 +1,5 @@
 {
-    "balance": 968.7075025047517,
+    "balance": 951.5873996337534,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -355,21 +355,41 @@
             "action": "BUY",
             "price": 0.0001809,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T09:22:29.320408+00:00",
+            "symbol": "SA",
+            "address": "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC",
+            "action": "SELL",
+            "price": 4.195e-05,
+            "amount": 7.6719,
+            "profit": -17.3281
+        },
+        {
+            "time": "2026-12-24T09:22:29.356210+00:00",
+            "symbol": "KEKIUS",
+            "address": "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump",
+            "action": "SELL",
+            "price": 1.505e-06,
+            "amount": 0.208,
+            "profit": -24.792
+        },
+        {
+            "time": "2026-12-24T09:22:29.431476+00:00",
+            "address": "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump",
+            "symbol": "ZECT",
+            "action": "BUY",
+            "price": 0.0001098,
+            "amount": 25.0
         }
     ],
     "positions": {
-        "JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC": {
-            "symbol": "SA",
-            "entry_price": 0.0001367,
-            "quantity": 182882.22384784202,
-            "invested": 25.0
-        },
-        "3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump": {
-            "symbol": "KEKIUS",
-            "entry_price": 0.0001809,
-            "quantity": 138197.89939192924,
+        "699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump": {
+            "symbol": "ZECT",
+            "entry_price": 0.0001098,
+            "quantity": 227686.70309653916,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T08:32:05.456058+00:00"
+    "last_scan": "2026-12-24T09:22:34.609005+00:00"
 }
