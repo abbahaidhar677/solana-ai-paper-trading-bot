@@ -218,14 +218,16 @@ if trades:
 else:
     st.info("Trade history is empty. No trades recorded yet.")
 
-st.divider()
+    st.divider()
 
-st.caption(
-    "SOLANA AI PAPER TRADING BOT | "
-    "Simulation only — Real trading disabled."
-)st.divider()
+    st.caption(
+        "SOLANA AI PAPER TRADING BOT | "
+        "Simulation only — Real trading disabled."
+    )
 
-st.subheader("📈 Trading Performance")
+    st.divider()
+
+    st.subheader("📈 Trading Performance")
 
 sell_trades = [
     trade for trade in trades
