@@ -1,5 +1,5 @@
 {
-    "balance": 829.1114753475689,
+    "balance": 821.7051872761798,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -549,6 +549,40 @@
             "action": "BUY",
             "price": 0.0002023,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T18:57:29.340133+00:00",
+            "symbol": "KEKIUS",
+            "address": "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo",
+            "action": "SELL",
+            "price": 0.000161,
+            "amount": 19.9455,
+            "profit": -5.0545
+        },
+        {
+            "time": "2026-12-24T18:57:29.461123+00:00",
+            "symbol": "ANTC",
+            "address": "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump",
+            "action": "SELL",
+            "price": 0.0002292,
+            "amount": 22.6482,
+            "profit": -2.3518
+        },
+        {
+            "time": "2026-12-24T18:57:29.923949+00:00",
+            "address": "ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump",
+            "symbol": "SA",
+            "action": "BUY",
+            "price": 0.0001292,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T18:57:32.572835+00:00",
+            "address": "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump",
+            "symbol": "RUDOLPH",
+            "action": "BUY",
+            "price": 0.0001877,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -558,22 +592,10 @@
             "quantity": 65325.32009406846,
             "invested": 25.0
         },
-        "FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo": {
-            "symbol": "KEKIUS",
-            "entry_price": 0.0002018,
-            "quantity": 123885.03468780972,
-            "invested": 25.0
-        },
         "JRgoYsTnXkpbYN1Ci1gLcYLZJme7eEhEQTAPfkHpump": {
             "symbol": "MOOVEON",
             "entry_price": 0.000955,
             "quantity": 26178.010471204187,
-            "invested": 25.0
-        },
-        "2gNg3QxqGGWuGg7JvVJHD2sAJKqcgBcmtWKzgnhepump": {
-            "symbol": "ANTC",
-            "entry_price": 0.000253,
-            "quantity": 98814.22924901184,
             "invested": 25.0
         },
         "rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13": {
@@ -581,7 +603,19 @@
             "entry_price": 0.0002023,
             "quantity": 123578.84330202668,
             "invested": 25.0
+        },
+        "ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump": {
+            "symbol": "SA",
+            "entry_price": 0.0001292,
+            "quantity": 193498.4520123839,
+            "invested": 25.0
+        },
+        "HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump": {
+            "symbol": "RUDOLPH",
+            "entry_price": 0.0001877,
+            "quantity": 133191.26265316995,
+            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T18:10:44.637856+00:00"
+    "last_scan": "2026-12-24T18:57:34.721280+00:00"
 }
