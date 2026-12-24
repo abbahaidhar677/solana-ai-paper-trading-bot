@@ -1,5 +1,5 @@
 {
-    "balance": 870.2378067066948,
+    "balance": 916.8623786269004,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -278,6 +278,24 @@
             "action": "BUY",
             "price": 0.0002483,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-24T05:25:39.488209+00:00",
+            "symbol": "JESUS",
+            "address": "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump",
+            "action": "SELL",
+            "price": 0.0001721,
+            "amount": 17.0938,
+            "profit": -7.9062
+        },
+        {
+            "time": "2026-12-24T05:25:39.521607+00:00",
+            "symbol": "KolMas",
+            "address": "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump",
+            "action": "SELL",
+            "price": 0.0002933,
+            "amount": 29.5308,
+            "profit": 4.5308
         }
     ],
     "positions": {
@@ -286,19 +304,7 @@
             "entry_price": 0.0002706,
             "quantity": 92387.28750923873,
             "invested": 25.0
-        },
-        "G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump": {
-            "symbol": "JESUS",
-            "entry_price": 0.0002517,
-            "quantity": 99324.59276916966,
-            "invested": 25.0
-        },
-        "3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump": {
-            "symbol": "KolMas",
-            "entry_price": 0.0002483,
-            "quantity": 100684.65565847764,
-            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T04:30:58.428461+00:00"
+    "last_scan": "2026-12-24T05:25:45.694734+00:00"
 }
