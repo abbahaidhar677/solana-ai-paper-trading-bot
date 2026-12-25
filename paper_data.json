@@ -1,5 +1,5 @@
 {
-    "balance": 904.9008105019599,
+    "balance": 894.7021235634664,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1128,6 +1128,23 @@
             "price": 7.602e-05,
             "amount": 12.6616,
             "profit": -12.3384
+        },
+        {
+            "time": "2026-12-25T17:28:33.155543+00:00",
+            "symbol": "REPL",
+            "address": "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL",
+            "action": "SELL",
+            "price": 8.567e-05,
+            "amount": 14.8013,
+            "profit": -10.1987
+        },
+        {
+            "time": "2026-12-25T17:28:34.059822+00:00",
+            "address": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+            "symbol": "TAPP",
+            "action": "BUY",
+            "price": 0.0002937,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -1137,18 +1154,18 @@
             "quantity": 65325.32009406846,
             "invested": 25.0
         },
-        "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": {
-            "symbol": "REPL",
-            "entry_price": 0.0001447,
-            "quantity": 172771.25086385626,
-            "invested": 25.0
-        },
         "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
             "symbol": "JELLYT",
             "entry_price": 0.0009446,
             "quantity": 26466.22909167902,
             "invested": 25.0
+        },
+        "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
+            "symbol": "TAPP",
+            "entry_price": 0.0002937,
+            "quantity": 85120.87163772558,
+            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T16:53:58.161903+00:00"
+    "last_scan": "2026-12-25T17:28:38.424337+00:00"
 }
