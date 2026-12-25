@@ -1,5 +1,5 @@
 {
-    "balance": 933.7866191608692,
+    "balance": 833.7866191608692,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -942,6 +942,38 @@
             "price": 0.0003994,
             "amount": 20.2535,
             "profit": -4.7465
+        },
+        {
+            "time": "2026-12-25T10:59:00.226694+00:00",
+            "address": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
+            "symbol": "RACCT",
+            "action": "BUY",
+            "price": 0.0001761,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T10:59:00.887048+00:00",
+            "address": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
+            "symbol": "KEKMAS",
+            "action": "BUY",
+            "price": 0.0001692,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T10:59:01.108149+00:00",
+            "address": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
+            "symbol": "DSI",
+            "action": "BUY",
+            "price": 0.0005261,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T10:59:03.537913+00:00",
+            "address": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
+            "symbol": "ULTRON",
+            "action": "BUY",
+            "price": 0.0001264,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -950,7 +982,31 @@
             "entry_price": 0.0003827,
             "quantity": 65325.32009406846,
             "invested": 25.0
+        },
+        "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": {
+            "symbol": "RACCT",
+            "entry_price": 0.0001761,
+            "quantity": 141964.79273140262,
+            "invested": 25.0
+        },
+        "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump": {
+            "symbol": "KEKMAS",
+            "entry_price": 0.0001692,
+            "quantity": 147754.13711583926,
+            "invested": 25.0
+        },
+        "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": {
+            "symbol": "DSI",
+            "entry_price": 0.0005261,
+            "quantity": 47519.48298802508,
+            "invested": 25.0
+        },
+        "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": {
+            "symbol": "ULTRON",
+            "entry_price": 0.0001264,
+            "quantity": 197784.81012658228,
+            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T10:15:09.714190+00:00"
+    "last_scan": "2026-12-25T10:59:04.398951+00:00"
 }
