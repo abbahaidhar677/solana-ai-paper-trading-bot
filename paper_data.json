@@ -1,5 +1,5 @@
 {
-    "balance": 790.9559541215169,
+    "balance": 794.838719652579,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -822,6 +822,31 @@
             "price": 0.0002155,
             "amount": 14.3094,
             "profit": -10.6906
+        },
+        {
+            "time": "2026-12-25T07:48:06.060319+00:00",
+            "symbol": "SANT",
+            "address": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+            "action": "SELL",
+            "price": 0.0004302,
+            "amount": 53.8828,
+            "profit": 28.8828
+        },
+        {
+            "time": "2026-12-25T07:48:07.688354+00:00",
+            "address": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
+            "symbol": "ULTRON",
+            "action": "BUY",
+            "price": 9.163e-05,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T07:48:10.169644+00:00",
+            "address": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+            "symbol": "2099",
+            "action": "BUY",
+            "price": 0.0002139,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -837,12 +862,18 @@
             "quantity": 98502.75807722617,
             "invested": 25.0
         },
-        "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": {
-            "symbol": "SANT",
-            "entry_price": 0.0001996,
-            "quantity": 125250.501002004,
+        "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": {
+            "symbol": "ULTRON",
+            "entry_price": 9.163e-05,
+            "quantity": 272836.40729018877,
+            "invested": 25.0
+        },
+        "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": {
+            "symbol": "2099",
+            "entry_price": 0.0002139,
+            "quantity": 116877.0453482936,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T06:36:48.344719+00:00"
+    "last_scan": "2026-12-25T07:48:11.607142+00:00"
 }
