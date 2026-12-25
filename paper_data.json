@@ -1,5 +1,5 @@
 {
-    "balance": 893.8840761430581,
+    "balance": 843.8840761430581,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -661,6 +661,22 @@
             "price": 0.0003091,
             "amount": 33.5249,
             "profit": 8.5249
+        },
+        {
+            "time": "2026-12-25T00:13:14.867859+00:00",
+            "address": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
+            "symbol": "JellyJelly",
+            "action": "BUY",
+            "price": 0.0001639,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T00:13:17.209504+00:00",
+            "address": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
+            "symbol": "SA",
+            "action": "BUY",
+            "price": 0.0004025,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -675,7 +691,19 @@
             "entry_price": 0.000955,
             "quantity": 26178.010471204187,
             "invested": 25.0
+        },
+        "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump": {
+            "symbol": "JellyJelly",
+            "entry_price": 0.0001639,
+            "quantity": 152532.0317266626,
+            "invested": 25.0
+        },
+        "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": {
+            "symbol": "SA",
+            "entry_price": 0.0004025,
+            "quantity": 62111.80124223602,
+            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-24T23:38:04.833087+00:00"
+    "last_scan": "2026-12-25T00:13:18.113250+00:00"
 }
