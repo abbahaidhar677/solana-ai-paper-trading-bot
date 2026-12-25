@@ -1,5 +1,5 @@
 {
-    "balance": 945.2457520829788,
+    "balance": 870.2457520829788,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1086,6 +1086,30 @@
             "price": 0.0001402,
             "amount": 22.9535,
             "profit": -2.0465
+        },
+        {
+            "time": "2026-12-25T15:29:00.367522+00:00",
+            "address": "297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump",
+            "symbol": "Fuku",
+            "action": "BUY",
+            "price": 0.0001501,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T15:29:01.770693+00:00",
+            "address": "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL",
+            "symbol": "REPL",
+            "action": "BUY",
+            "price": 0.0001447,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T15:29:02.733977+00:00",
+            "address": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+            "symbol": "JELLYT",
+            "action": "BUY",
+            "price": 0.0009446,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -1100,7 +1124,25 @@
             "entry_price": 0.002769,
             "quantity": 9028.530155290719,
             "invested": 25.0
+        },
+        "297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump": {
+            "symbol": "Fuku",
+            "entry_price": 0.0001501,
+            "quantity": 166555.6295802798,
+            "invested": 25.0
+        },
+        "EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL": {
+            "symbol": "REPL",
+            "entry_price": 0.0001447,
+            "quantity": 172771.25086385626,
+            "invested": 25.0
+        },
+        "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
+            "symbol": "JELLYT",
+            "entry_price": 0.0009446,
+            "quantity": 26466.22909167902,
+            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T14:49:42.714601+00:00"
+    "last_scan": "2026-12-25T15:29:04.444348+00:00"
 }
