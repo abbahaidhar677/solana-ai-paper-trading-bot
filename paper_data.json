@@ -1,5 +1,5 @@
 {
-    "balance": 915.7626884147187,
+    "balance": 902.4347030835246,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1043,6 +1043,31 @@
             "action": "BUY",
             "price": 0.0003194,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T14:06:42.597852+00:00",
+            "symbol": "JELLYT",
+            "address": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+            "action": "SELL",
+            "price": 0.00128,
+            "amount": 36.672,
+            "profit": 11.672
+        },
+        {
+            "time": "2026-12-25T14:06:46.150947+00:00",
+            "address": "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt",
+            "symbol": "RACCT",
+            "action": "BUY",
+            "price": 0.0001527,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T14:06:46.632003+00:00",
+            "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+            "symbol": "HELP",
+            "action": "BUY",
+            "price": 0.002769,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -1052,18 +1077,24 @@
             "quantity": 65325.32009406846,
             "invested": 25.0
         },
-        "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
-            "symbol": "JELLYT",
-            "entry_price": 0.0008726,
-            "quantity": 28650.011460004585,
-            "invested": 25.0
-        },
         "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": {
             "symbol": "DSI",
             "entry_price": 0.0003194,
             "quantity": 78271.75954915467,
             "invested": 25.0
+        },
+        "8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt": {
+            "symbol": "RACCT",
+            "entry_price": 0.0001527,
+            "quantity": 163719.71185330715,
+            "invested": 25.0
+        },
+        "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": {
+            "symbol": "HELP",
+            "entry_price": 0.002769,
+            "quantity": 9028.530155290719,
+            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T13:16:41.653832+00:00"
+    "last_scan": "2026-12-25T14:06:47.050945+00:00"
 }
