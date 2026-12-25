@@ -1,5 +1,5 @@
 {
-    "balance": 934.1137522445059,
+    "balance": 915.7626884147187,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1018,6 +1018,31 @@
             "price": 0.00294,
             "amount": 30.8047,
             "profit": 5.8047
+        },
+        {
+            "time": "2026-12-25T13:16:35.886775+00:00",
+            "symbol": "KEKMAS",
+            "address": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
+            "action": "SELL",
+            "price": 0.0002142,
+            "amount": 31.6489,
+            "profit": 6.6489
+        },
+        {
+            "time": "2026-12-25T13:16:36.576405+00:00",
+            "address": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+            "symbol": "JELLYT",
+            "action": "BUY",
+            "price": 0.0008726,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T13:16:41.182880+00:00",
+            "address": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
+            "symbol": "DSI",
+            "action": "BUY",
+            "price": 0.0003194,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -1027,12 +1052,18 @@
             "quantity": 65325.32009406846,
             "invested": 25.0
         },
-        "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump": {
-            "symbol": "KEKMAS",
-            "entry_price": 0.0001692,
-            "quantity": 147754.13711583926,
+        "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
+            "symbol": "JELLYT",
+            "entry_price": 0.0008726,
+            "quantity": 28650.011460004585,
+            "invested": 25.0
+        },
+        "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": {
+            "symbol": "DSI",
+            "entry_price": 0.0003194,
+            "quantity": 78271.75954915467,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T12:17:25.460252+00:00"
+    "last_scan": "2026-12-25T13:16:41.653832+00:00"
 }
