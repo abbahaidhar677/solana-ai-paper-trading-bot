@@ -1,5 +1,5 @@
 {
-    "balance": 872.0585118896227,
+    "balance": 910.7586280486314,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1281,6 +1281,16 @@
             "action": "BUY",
             "price": 0.0001793,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T22:48:47.169809+00:00",
+            "symbol": "ZECARD",
+            "address": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
+            "action": "SELL",
+            "price": 0.0003006,
+            "amount": 38.7001,
+            "fee": 0.097,
+            "profit": 13.7001
         }
     ],
     "positions": {
@@ -1288,20 +1298,18 @@
             "symbol": "GIRK",
             "entry_price": 0.0003827,
             "quantity": 65325.32009406846,
-            "invested": 25.0
-        },
-        "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": {
-            "symbol": "ZECARD",
-            "entry_price": 0.0001937,
-            "quantity": 129065.56530717605,
-            "invested": 25.0
+            "invested": 25.0,
+            "last_price": 0.0003703
         },
         "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump": {
             "symbol": "SKYNETCAT",
             "entry_price": 0.0001793,
             "quantity": 139431.12102621305,
-            "invested": 25.0
+            "invested": 25.0,
+            "last_price": 0.0001828
         }
     },
-    "last_scan": "2026-12-25T21:20:54.045881+00:00"
+    "last_scan": "2026-12-25T22:48:52.314240+00:00",
+    "daily_date": "2026-12-25",
+    "daily_start_equity": 947.0585118896227
 }
