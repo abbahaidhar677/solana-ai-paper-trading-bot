@@ -1,5 +1,5 @@
 {
-    "balance": 950.3199185170034,
+    "balance": 875.3199185170034,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1180,6 +1180,30 @@
             "price": 0.0001297,
             "amount": 12.7909,
             "profit": -12.2091
+        },
+        {
+            "time": "2026-12-25T19:31:18.524314+00:00",
+            "address": "2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump",
+            "symbol": "JELLYC",
+            "action": "BUY",
+            "price": 0.0001923,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T19:31:20.437308+00:00",
+            "address": "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump",
+            "symbol": "GOAT",
+            "action": "BUY",
+            "price": 0.0001929,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T19:31:20.901572+00:00",
+            "address": "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump",
+            "symbol": "wobbles",
+            "action": "BUY",
+            "price": 0.0003503,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -1188,7 +1212,25 @@
             "entry_price": 0.0003827,
             "quantity": 65325.32009406846,
             "invested": 25.0
+        },
+        "2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump": {
+            "symbol": "JELLYC",
+            "entry_price": 0.0001923,
+            "quantity": 130005.20020800832,
+            "invested": 25.0
+        },
+        "tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump": {
+            "symbol": "GOAT",
+            "entry_price": 0.0001929,
+            "quantity": 129600.82944530845,
+            "invested": 25.0
+        },
+        "49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump": {
+            "symbol": "wobbles",
+            "entry_price": 0.0003503,
+            "quantity": 71367.39937196688,
+            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T18:49:19.352315+00:00"
+    "last_scan": "2026-12-25T19:31:24.184974+00:00"
 }
