@@ -1,5 +1,5 @@
 {
-    "balance": 849.6216073600175,
+    "balance": 803.3976950855216,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -703,6 +703,39 @@
             "action": "BUY",
             "price": 8.481e-05,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T02:18:22.422857+00:00",
+            "symbol": "STACK",
+            "address": "4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack",
+            "action": "SELL",
+            "price": 9.762e-05,
+            "amount": 28.7761,
+            "profit": 3.7761
+        },
+        {
+            "time": "2026-12-25T02:18:22.706959+00:00",
+            "address": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
+            "symbol": "JESUS",
+            "action": "BUY",
+            "price": 0.0005268,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T02:18:22.932516+00:00",
+            "address": "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump",
+            "symbol": "COOLMOON",
+            "action": "BUY",
+            "price": 0.0002225,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T02:18:23.846462+00:00",
+            "address": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
+            "symbol": "SANTAKEK",
+            "action": "BUY",
+            "price": 0.0007319,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -718,12 +751,24 @@
             "quantity": 26178.010471204187,
             "invested": 25.0
         },
-        "4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack": {
-            "symbol": "STACK",
-            "entry_price": 8.481e-05,
-            "quantity": 294776.5593679991,
+        "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump": {
+            "symbol": "JESUS",
+            "entry_price": 0.0005268,
+            "quantity": 47456.34016704631,
+            "invested": 25.0
+        },
+        "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump": {
+            "symbol": "COOLMOON",
+            "entry_price": 0.0002225,
+            "quantity": 112359.55056179776,
+            "invested": 25.0
+        },
+        "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump": {
+            "symbol": "SANTAKEK",
+            "entry_price": 0.0007319,
+            "quantity": 34157.67181308922,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T01:21:51.643191+00:00"
+    "last_scan": "2026-12-25T02:18:28.055410+00:00"
 }
