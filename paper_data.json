@@ -1,5 +1,5 @@
 {
-    "balance": 894.7021235634664,
+    "balance": 937.5289914953072,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1145,6 +1145,32 @@
             "action": "BUY",
             "price": 0.0002937,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T18:03:33.408378+00:00",
+            "symbol": "JELLYT",
+            "address": "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump",
+            "action": "SELL",
+            "price": 0.0007112,
+            "amount": 18.8228,
+            "profit": -6.1772
+        },
+        {
+            "time": "2026-12-25T18:03:33.442991+00:00",
+            "symbol": "TAPP",
+            "address": "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump",
+            "action": "SELL",
+            "price": 0.0005757,
+            "amount": 49.0041,
+            "profit": 24.0041
+        },
+        {
+            "time": "2026-12-25T18:03:37.688222+00:00",
+            "address": "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump",
+            "symbol": "Pumpmas",
+            "action": "BUY",
+            "price": 0.0002535,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -1154,18 +1180,12 @@
             "quantity": 65325.32009406846,
             "invested": 25.0
         },
-        "FYgaJcuqXyL7RWdpgUHcxc2Lx74hDUyhuvEAAMv8pump": {
-            "symbol": "JELLYT",
-            "entry_price": 0.0009446,
-            "quantity": 26466.22909167902,
-            "invested": 25.0
-        },
-        "2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump": {
-            "symbol": "TAPP",
-            "entry_price": 0.0002937,
-            "quantity": 85120.87163772558,
+        "9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump": {
+            "symbol": "Pumpmas",
+            "entry_price": 0.0002535,
+            "quantity": 98619.32938856016,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T17:28:38.424337+00:00"
+    "last_scan": "2026-12-25T18:03:38.429418+00:00"
 }
