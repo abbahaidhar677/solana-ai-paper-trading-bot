@@ -1,5 +1,5 @@
 {
-    "balance": 821.2079079898525,
+    "balance": 879.0281794895787,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -872,6 +872,58 @@
             "action": "BUY",
             "price": 0.0002019,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T09:27:02.852596+00:00",
+            "symbol": "ULTRON",
+            "address": "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump",
+            "action": "SELL",
+            "price": 0.0001171,
+            "amount": 31.9491,
+            "profit": 6.9491
+        },
+        {
+            "time": "2026-12-25T09:27:02.887600+00:00",
+            "symbol": "2099",
+            "address": "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump",
+            "action": "SELL",
+            "price": 0.0001955,
+            "amount": 22.8495,
+            "profit": -2.1505
+        },
+        {
+            "time": "2026-12-25T09:27:02.920475+00:00",
+            "symbol": "KEKMAS",
+            "address": "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump",
+            "action": "SELL",
+            "price": 0.0001843,
+            "amount": 20.1465,
+            "profit": -4.8535
+        },
+        {
+            "time": "2026-12-25T09:27:02.953090+00:00",
+            "symbol": "DSI",
+            "address": "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump",
+            "action": "SELL",
+            "price": 0.0002655,
+            "amount": 32.8752,
+            "profit": 7.8752
+        },
+        {
+            "time": "2026-12-25T09:27:03.004400+00:00",
+            "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+            "symbol": "HELP",
+            "action": "BUY",
+            "price": 0.002454,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T09:27:07.958348+00:00",
+            "address": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+            "symbol": "SANT",
+            "action": "BUY",
+            "price": 0.000493,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -881,30 +933,18 @@
             "quantity": 65325.32009406846,
             "invested": 25.0
         },
-        "ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump": {
-            "symbol": "ULTRON",
-            "entry_price": 9.163e-05,
-            "quantity": 272836.40729018877,
+        "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": {
+            "symbol": "HELP",
+            "entry_price": 0.002454,
+            "quantity": 10187.449062754686,
             "invested": 25.0
         },
-        "GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump": {
-            "symbol": "2099",
-            "entry_price": 0.0002139,
-            "quantity": 116877.0453482936,
-            "invested": 25.0
-        },
-        "4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump": {
-            "symbol": "KEKMAS",
-            "entry_price": 0.0002287,
-            "quantity": 109313.51114997813,
-            "invested": 25.0
-        },
-        "3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump": {
-            "symbol": "DSI",
-            "entry_price": 0.0002019,
-            "quantity": 123823.67508667657,
+        "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": {
+            "symbol": "SANT",
+            "entry_price": 0.000493,
+            "quantity": 50709.93914807303,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T08:38:53.753947+00:00"
+    "last_scan": "2026-12-25T09:27:08.382249+00:00"
 }
