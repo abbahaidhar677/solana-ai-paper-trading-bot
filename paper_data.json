@@ -1,5 +1,5 @@
 {
-    "balance": 879.0281794895787,
+    "balance": 933.7866191608692,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -924,6 +924,24 @@
             "action": "BUY",
             "price": 0.000493,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T10:15:03.114396+00:00",
+            "symbol": "HELP",
+            "address": "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG",
+            "action": "SELL",
+            "price": 0.003387,
+            "amount": 34.5049,
+            "profit": 9.5049
+        },
+        {
+            "time": "2026-12-25T10:15:03.145370+00:00",
+            "symbol": "SANT",
+            "address": "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump",
+            "action": "SELL",
+            "price": 0.0003994,
+            "amount": 20.2535,
+            "profit": -4.7465
         }
     ],
     "positions": {
@@ -932,19 +950,7 @@
             "entry_price": 0.0003827,
             "quantity": 65325.32009406846,
             "invested": 25.0
-        },
-        "2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG": {
-            "symbol": "HELP",
-            "entry_price": 0.002454,
-            "quantity": 10187.449062754686,
-            "invested": 25.0
-        },
-        "4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump": {
-            "symbol": "SANT",
-            "entry_price": 0.000493,
-            "quantity": 50709.93914807303,
-            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T09:27:08.382249+00:00"
+    "last_scan": "2026-12-25T10:15:09.714190+00:00"
 }
