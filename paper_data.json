@@ -1299,17 +1299,17 @@
             "entry_price": 0.0003827,
             "quantity": 65325.32009406846,
             "invested": 25.0,
-            "last_price": 0.0003703
+            "last_price": 0.0003759
         },
         "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump": {
             "symbol": "SKYNETCAT",
             "entry_price": 0.0001793,
             "quantity": 139431.12102621305,
             "invested": 25.0,
-            "last_price": 0.0001828
+            "last_price": 0.0001819
         }
     },
-    "last_scan": "2026-12-25T22:48:52.314240+00:00",
+    "last_scan": "2026-12-25T23:20:53.570971+00:00",
     "daily_date": "2026-12-25",
     "daily_start_equity": 947.0585118896227
 }
