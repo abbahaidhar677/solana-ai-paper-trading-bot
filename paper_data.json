@@ -1,5 +1,5 @@
 {
-    "balance": 803.3976950855216,
+    "balance": 846.2396427736572,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -736,6 +736,33 @@
             "action": "BUY",
             "price": 0.0007319,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T03:10:00.548050+00:00",
+            "symbol": "JESUS",
+            "address": "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump",
+            "action": "SELL",
+            "price": 0.0004759,
+            "amount": 22.5845,
+            "profit": -2.4155
+        },
+        {
+            "time": "2026-12-25T03:10:00.598497+00:00",
+            "symbol": "COOLMOON",
+            "address": "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump",
+            "action": "SELL",
+            "price": 1.264e-06,
+            "amount": 0.142,
+            "profit": -24.858
+        },
+        {
+            "time": "2026-12-25T03:10:00.658808+00:00",
+            "symbol": "SANTAKEK",
+            "address": "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump",
+            "action": "SELL",
+            "price": 0.0005889,
+            "amount": 20.1155,
+            "profit": -4.8845
         }
     ],
     "positions": {
@@ -750,25 +777,7 @@
             "entry_price": 0.000955,
             "quantity": 26178.010471204187,
             "invested": 25.0
-        },
-        "2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump": {
-            "symbol": "JESUS",
-            "entry_price": 0.0005268,
-            "quantity": 47456.34016704631,
-            "invested": 25.0
-        },
-        "3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump": {
-            "symbol": "COOLMOON",
-            "entry_price": 0.0002225,
-            "quantity": 112359.55056179776,
-            "invested": 25.0
-        },
-        "8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump": {
-            "symbol": "SANTAKEK",
-            "entry_price": 0.0007319,
-            "quantity": 34157.67181308922,
-            "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T02:18:28.055410+00:00"
+    "last_scan": "2026-12-25T03:10:06.499561+00:00"
 }
