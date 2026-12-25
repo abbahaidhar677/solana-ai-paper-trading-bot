@@ -1,5 +1,5 @@
 {
-    "balance": 843.8840761430581,
+    "balance": 849.6216073600175,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -677,6 +677,32 @@
             "action": "BUY",
             "price": 0.0004025,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T01:21:46.004798+00:00",
+            "symbol": "JellyJelly",
+            "address": "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump",
+            "action": "SELL",
+            "price": 5.936e-05,
+            "amount": 9.0543,
+            "profit": -15.9457
+        },
+        {
+            "time": "2026-12-25T01:21:46.032964+00:00",
+            "symbol": "SA",
+            "address": "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump",
+            "action": "SELL",
+            "price": 0.0003491,
+            "amount": 21.6832,
+            "profit": -3.3168
+        },
+        {
+            "time": "2026-12-25T01:21:51.443033+00:00",
+            "address": "4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack",
+            "symbol": "STACK",
+            "action": "BUY",
+            "price": 8.481e-05,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -692,18 +718,12 @@
             "quantity": 26178.010471204187,
             "invested": 25.0
         },
-        "DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump": {
-            "symbol": "JellyJelly",
-            "entry_price": 0.0001639,
-            "quantity": 152532.0317266626,
-            "invested": 25.0
-        },
-        "7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump": {
-            "symbol": "SA",
-            "entry_price": 0.0004025,
-            "quantity": 62111.80124223602,
+        "4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack": {
+            "symbol": "STACK",
+            "entry_price": 8.481e-05,
+            "quantity": 294776.5593679991,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T00:13:18.113250+00:00"
+    "last_scan": "2026-12-25T01:21:51.643191+00:00"
 }
