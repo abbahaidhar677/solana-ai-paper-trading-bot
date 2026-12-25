@@ -1,5 +1,5 @@
 {
-    "balance": 881.5654815883613,
+    "balance": 876.7802055147416,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1239,6 +1239,31 @@
             "action": "BUY",
             "price": 8.15e-05,
             "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T20:45:43.324700+00:00",
+            "symbol": "MEMEMAS",
+            "address": "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump",
+            "action": "SELL",
+            "price": 0.0001474,
+            "amount": 45.2147,
+            "profit": 20.2147
+        },
+        {
+            "time": "2026-12-25T20:45:43.815957+00:00",
+            "address": "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump",
+            "symbol": "DOGEHELP",
+            "action": "BUY",
+            "price": 0.0002102,
+            "amount": 25.0
+        },
+        {
+            "time": "2026-12-25T20:45:44.262349+00:00",
+            "address": "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump",
+            "symbol": "ZECARD",
+            "action": "BUY",
+            "price": 0.0001937,
+            "amount": 25.0
         }
     ],
     "positions": {
@@ -1248,12 +1273,18 @@
             "quantity": 65325.32009406846,
             "invested": 25.0
         },
-        "5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump": {
-            "symbol": "MEMEMAS",
-            "entry_price": 8.15e-05,
-            "quantity": 306748.4662576687,
+        "BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump": {
+            "symbol": "DOGEHELP",
+            "entry_price": 0.0002102,
+            "quantity": 118934.34823977166,
+            "invested": 25.0
+        },
+        "BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump": {
+            "symbol": "ZECARD",
+            "entry_price": 0.0001937,
+            "quantity": 129065.56530717605,
             "invested": 25.0
         }
     },
-    "last_scan": "2026-12-25T20:10:04.193543+00:00"
+    "last_scan": "2026-12-25T20:45:49.261549+00:00"
 }
