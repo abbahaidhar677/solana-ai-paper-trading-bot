@@ -1,5 +1,5 @@
 {
-    "balance": 934.1778532903351,
+    "balance": 969.8386173728783,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1301,18 +1301,20 @@
             "amount": 23.4192,
             "fee": 0.0587,
             "profit": -1.5808
+        },
+        {
+            "time": "2026-12-26T13:55:21.078131+00:00",
+            "symbol": "SKYNETCAT",
+            "address": "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump",
+            "action": "SELL",
+            "price": 0.0002564,
+            "amount": 35.6608,
+            "fee": 0.0894,
+            "profit": 10.6608
         }
     ],
-    "positions": {
-        "DEFvuEAd15HA9xjJpg7WAKBKirJpaxJ1ox5ha7KPpump": {
-            "symbol": "SKYNETCAT",
-            "entry_price": 0.0001793,
-            "quantity": 139431.12102621305,
-            "invested": 25.0,
-            "last_price": 0.0001826
-        }
-    },
-    "last_scan": "2026-12-26T13:15:15.932766+00:00",
+    "positions": {},
+    "last_scan": "2026-12-26T13:55:25.416192+00:00",
     "daily_date": "2026-12-26",
     "daily_start_equity": 961.1649457102517
 }
