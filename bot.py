@@ -127,12 +127,19 @@ def analyze_token(address):
         result = response.json()
         pairs = result.get("pairs") or []
 
+        
         pairs = [
             p for p in pairs
             if isinstance(p, dict)
             and p.get("chainId") == "solana"
+            and (
+                (p.get("baseToken") or {}).get(
+                    "address", ""
+                ).lower() == address.lower()
+            )
             and number(p.get("priceUsd")) > 0
         ]
+
 
         if not pairs:
             return None
