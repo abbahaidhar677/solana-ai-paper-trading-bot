@@ -106,16 +106,49 @@ st.caption("Real market scanner | Simulated trades | No real orders")
 if st.button("🔄 Refresh Dashboard"):
     st.rerun()
 
+
 # Portfolio calculations
-balance = float(data["balance"])
+balance = float(data.get("balance", 0))
 open_positions = len(positions)
 total_trades = len(trades)
 
+market_value = 0.0
+invested_value = 0.0
+
+for position in positions.values():
+    quantity = float(position.get("quantity", 0))
+    price = float(position.get(
+        "last_price",
+        position.get("entry_price", 0)
+    ))
+    invested = float(position.get("invested", 0))
+
+    market_value += quantity * price
+    invested_value += invested
+
+portfolio_equity = balance + market_value
+unrealized_profit = market_value - invested_value
+
 realized_profit = sum(
-    float(trade.get("profit", 0))
+    float(trade.get("profit", 0) or 0)
     for trade in trades
     if trade.get("action") == "SELL"
 )
+st.divider()
+
+st.subheader("📊 Portfolio Overview")
+
+col1, col2, col3 = st.columns(3)
+
+col1.metric("Available Balance", f"${balance:,.2f}")
+col2.metric("Open Positions", open_positions)
+col3.metric("Total Trades", total_trades)
+
+col4, col5, col6 = st.columns(3)
+
+col4.metric("Realized P/L", f"${realized_profit:,.2f}")
+col5.metric("Portfolio Equity", f"${portfolio_equity:,.2f}")
+col6.metric("Unrealized P/L", f"${unrealized_profit:,.2f}")
 
 total_buys = sum(
     1 for trade in trades
@@ -126,17 +159,6 @@ total_sells = sum(
     1 for trade in trades
     if trade.get("action") == "SELL"
 )
-
-st.divider()
-
-st.subheader("📊 Portfolio Overview")
-
-col1, col2, col3, col4 = st.columns(4)
-
-col1.metric("Available Balance", f"${balance:,.2f}")
-col2.metric("Open Positions", open_positions)
-col3.metric("Total Trades", total_trades)
-col4.metric("Realized P/L", f"${realized_profit:,.2f}")
 
 st.divider()
 
