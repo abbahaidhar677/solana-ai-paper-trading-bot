@@ -1306,10 +1306,10 @@
             "entry_price": 0.0001793,
             "quantity": 139431.12102621305,
             "invested": 25.0,
-            "last_price": 0.0001854
+            "last_price": 0.000185
         }
     },
-    "last_scan": "2026-12-25T23:53:01.454483+00:00",
-    "daily_date": "2026-12-25",
-    "daily_start_equity": 947.0585118896227
+    "last_scan": "2026-12-26T00:28:58.747903+00:00",
+    "daily_date": "2026-12-26",
+    "daily_start_equity": 961.1649457102517
 }
