@@ -1,5 +1,5 @@
 {
-    "balance": 939.892506060333,
+    "balance": 963.1202193836863,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1339,18 +1339,20 @@
             "amount": 20.1789,
             "fee": 0.0506,
             "profit": -4.8836
+        },
+        {
+            "time": "2026-12-27T17:30:45.425716+00:00",
+            "symbol": "E",
+            "address": "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump",
+            "action": "SELL",
+            "price": 0.0009333,
+            "amount": 23.2277,
+            "fee": 0.0582,
+            "profit": -1.8348
         }
     ],
-    "positions": {
-        "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump": {
-            "symbol": "E",
-            "entry_price": 0.001002,
-            "last_price": 0.001001,
-            "quantity": 24950.0998003992,
-            "invested": 25.0625
-        }
-    },
-    "last_scan": "2026-12-27T17:00:48.109269+00:00",
+    "positions": {},
+    "last_scan": "2026-12-27T17:30:49.899376+00:00",
     "daily_date": "2026-12-27",
     "daily_start_equity": 969.8386173728783
 }
