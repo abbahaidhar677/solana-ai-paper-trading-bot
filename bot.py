@@ -292,21 +292,23 @@ def daily_loss_percent(data):
     )
 
 
+
 def buy_token(data, token):
     address = token["address"]
+    symbol = token["symbol"]
+    reasons = []
 
     if len(data["positions"]) >= MAX_OPEN_POSITIONS:
-        return
+        reasons.append("Maximum open positions reached")
 
     if address in data["positions"]:
-        return
+        reasons.append("Token already has an open position")
 
     if daily_buys(data) >= MAX_BUYS_PER_DAY:
-        return
+        reasons.append("Daily BUY limit reached")
 
     if daily_loss_percent(data) >= DAILY_LOSS_LIMIT:
-        print("DAILY LOSS LIMIT: BUY BLOCKED")
-        return
+        reasons.append("Daily loss limit reached")
 
     cutoff = datetime.now(timezone.utc) - timedelta(
         minutes=COOLDOWN_MINUTES
@@ -322,8 +324,13 @@ def buy_token(data, token):
                     trade["time"]
                 )
 
+                if sold_at.tzinfo is None:
+                    sold_at = sold_at.replace(
+                        tzinfo=timezone.utc
+                    )
+
                 if sold_at > cutoff:
-                    return
+                    reasons.append("Cooldown period active")
 
             except (ValueError, TypeError, KeyError):
                 pass
@@ -331,24 +338,35 @@ def buy_token(data, token):
             break
 
     if number(data["balance"]) < TRADE_AMOUNT * (1 + FEE_RATE):
-        return
+        reasons.append("Insufficient balance")
 
-    if token["price"] <= 0:
-        return
+    if number(token["price"]) <= 0:
+        reasons.append("Invalid token price")
 
-    if token["liquidity"] < MIN_LIQUIDITY_BUY:
-        return
+    if number(token["liquidity"]) < MIN_LIQUIDITY_BUY:
+        reasons.append("Liquidity below minimum")
 
-    if token["volume"] < MIN_VOLUME_BUY:
-        return
+    if number(token["volume"]) < MIN_VOLUME_BUY:
+        reasons.append("Volume below minimum")
 
-    if token["age_hours"] < MIN_TOKEN_AGE_HOURS:
-        return
+    if number(token["age_hours"]) < MIN_TOKEN_AGE_HOURS:
+        reasons.append("Token age below minimum")
 
-    if token["change_h1"] <= 0 or token["change"] <= 0:
-        return
+    if (
+        number(token["change_h1"]) <= 0
+        or number(token["change"]) <= 0
+    ):
+        reasons.append("Negative price movement")
 
-    if token["score"] < MINIMUM_SCORE:
+    if number(token["score"]) < MINIMUM_SCORE:
+        reasons.append("Score below minimum")
+
+    if reasons:
+        for reason in reasons:
+            print(
+                "BUY REJECTED:", symbol,
+                "| Reason:", reason
+            )
         return
 
     cost = TRADE_AMOUNT * (1 + FEE_RATE)
@@ -357,7 +375,7 @@ def buy_token(data, token):
     data["balance"] -= cost
 
     data["positions"][address] = {
-        "symbol": token["symbol"],
+        "symbol": symbol,
         "entry_price": token["price"],
         "last_price": token["price"],
         "quantity": quantity,
@@ -367,14 +385,14 @@ def buy_token(data, token):
     data["trades"].append({
         "time": now(),
         "address": address,
-        "symbol": token["symbol"],
+        "symbol": symbol,
         "action": "BUY",
         "price": token["price"],
         "amount": TRADE_AMOUNT,
         "fee": round(cost - TRADE_AMOUNT, 4)
     })
 
-    print("PAPER BUY:", token["symbol"])
+    print("PAPER BUY:", symbol)
 
 
 def check_positions(data):
@@ -472,8 +490,7 @@ def run_once():
                 "| Change:", token["change"], "%"
             )
 
-            if token["score"] >= MINIMUM_SCORE:
-                buy_token(data, token)
+           buy_token(data, token) 
 
             time.sleep(0.2)
 
