@@ -1345,12 +1345,12 @@
         "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump": {
             "symbol": "E",
             "entry_price": 0.001002,
-            "last_price": 0.000984,
+            "last_price": 0.001001,
             "quantity": 24950.0998003992,
             "invested": 25.0625
         }
     },
-    "last_scan": "2026-12-27T16:25:31.116281+00:00",
+    "last_scan": "2026-12-27T17:00:48.109269+00:00",
     "daily_date": "2026-12-27",
     "daily_start_equity": 969.8386173728783
 }
