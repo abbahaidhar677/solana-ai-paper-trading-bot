@@ -1,5 +1,5 @@
 {
-    "balance": 944.7761173728783,
+    "balance": 919.7136173728783,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1320,18 +1320,34 @@
             "price": 0.001002,
             "amount": 25.0,
             "fee": 0.0625
+        },
+        {
+            "time": "2026-12-27T13:37:55.327108+00:00",
+            "address": "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump",
+            "symbol": "TESTNET",
+            "action": "BUY",
+            "price": 9.653e-05,
+            "amount": 25.0,
+            "fee": 0.0625
         }
     ],
     "positions": {
         "QTXLHxHwcNq2DEJ1FVvoTatuajZAisdg6oYDCzypump": {
             "symbol": "E",
             "entry_price": 0.001002,
-            "last_price": 0.001002,
+            "last_price": 0.001029,
             "quantity": 24950.0998003992,
+            "invested": 25.0625
+        },
+        "DSenzxKkwWvsV1AFCmTuLVs6M5oiv1KUBkfvrmogpump": {
+            "symbol": "TESTNET",
+            "entry_price": 9.653e-05,
+            "last_price": 9.653e-05,
+            "quantity": 258986.8434683518,
             "invested": 25.0625
         }
     },
-    "last_scan": "2026-12-27T12:53:38.398819+00:00",
+    "last_scan": "2026-12-27T13:37:59.327114+00:00",
     "daily_date": "2026-12-27",
     "daily_start_equity": 969.8386173728783
 }
