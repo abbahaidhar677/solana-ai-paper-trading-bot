@@ -481,18 +481,18 @@ def run_once():
             if not token:
                 continue
 
-            print(
-                token["symbol"],
-                "| Score:", token["score"],
-                "| Liquidity:", round(token["liquidity"], 2),
-                "| Volume:", round(token["volume"], 2),
-                "| Age:", round(token["age_hours"], 1),
-                "| Change:", token["change"], "%"
+     print(
+       token["symbol"],
+       "| Score:", token["score"],
+       "| Liquidity:", round(token["liquidity"], 2),
+       "| Volume:", round(token["volume"], 2),
+       "| Age:", round(token["age_hours"], 1),
+       "| Change:", token["change"], "%"
             )
 
-           buy_token(data, token) 
+        buy_token(data, token) 
 
-            time.sleep(0.2)
+        time.sleep(0.2)
 
     data["last_scan"] = now()
 
