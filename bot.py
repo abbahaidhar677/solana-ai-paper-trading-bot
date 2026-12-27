@@ -54,7 +54,6 @@ def load_data():
     if os.path.exists(DATA_FILE):
         with open(DATA_FILE, "r", encoding="utf-8") as file:
             data = json.load(file)
-
         if not isinstance(data, dict):
             raise ValueError("Invalid paper_data.json format")
     else:
@@ -77,16 +76,13 @@ def load_data():
         raise ValueError("Invalid positions data")
 
     data["balance"] = number(data["balance"], INITIAL_BALANCE)
-
     return data
 
 
 def save_data(data):
     temp_file = DATA_FILE + ".tmp"
-
     with open(temp_file, "w", encoding="utf-8") as file:
         json.dump(data, file, indent=4)
-
     os.replace(temp_file, DATA_FILE)
 
 
@@ -96,7 +92,6 @@ def get_tokens():
             DEXSCREENER_API,
             timeout=REQUEST_TIMEOUT
         )
-
         response.raise_for_status()
         tokens = response.json()
 
@@ -134,11 +129,7 @@ def analyze_token(address):
     )
 
     try:
-        response = requests.get(
-            url,
-            timeout=REQUEST_TIMEOUT
-        )
-
+        response = requests.get(url, timeout=REQUEST_TIMEOUT)
         response.raise_for_status()
         result = response.json()
         pairs = result.get("pairs") or []
@@ -172,12 +163,9 @@ def analyze_token(address):
         liquidity = number(
             (pair.get("liquidity") or {}).get("usd")
         )
+        volume = number((pair.get("volume") or {}).get("h24"))
 
-        volume = number(
-            (pair.get("volume") or {}).get("h24")
-        )
-
-changes = pair.get("priceChange") or {}
+        changes = pair.get("priceChange") or {}
         change_h1 = number(changes.get("h1"))
         change_h24 = number(changes.get("h24"))
 
@@ -187,12 +175,10 @@ changes = pair.get("priceChange") or {}
 
         buys_h1 = number(tx_h1.get("buys"))
         sells_h1 = number(tx_h1.get("sells"))
-
         buys_h24 = number(tx_h24.get("buys"))
         sells_h24 = number(tx_h24.get("sells"))
 
         created = number(pair.get("pairCreatedAt"))
-
         age_hours = 0.0
 
         if created > 0:
@@ -202,30 +188,22 @@ changes = pair.get("priceChange") or {}
             )
 
         price = number(pair.get("priceUsd"))
-
         score = 0
 
         if liquidity >= MIN_LIQUIDITY_BUY:
             score += 2
-
         if volume >= MIN_VOLUME_BUY:
             score += 2
-
         if change_h1 > 0:
             score += 1
-
         if 0 < change_h24 <= 30:
             score += 1
-
         if buys_h1 > sells_h1:
             score += 1
-
         if buys_h24 > sells_h24:
             score += 1
-
         if age_hours >= MIN_TOKEN_AGE_HOURS:
             score += 1
-
         if liquidity > 0 and 0.05 <= volume / liquidity <= 5:
             score += 1
 
@@ -279,14 +257,12 @@ def portfolio_value(data):
 
     for position in data["positions"].values():
         quantity = number(position.get("quantity"))
-
         price = number(
             position.get(
                 "last_price",
                 position.get("entry_price", 0)
             )
         )
-
         value += quantity * price
 
     return value
@@ -315,7 +291,6 @@ def daily_loss_percent(data):
 def buy_token(data, token):
     address = token["address"]
     symbol = token["symbol"]
-
     reasons = []
 
     if len(data["positions"]) >= MAX_OPEN_POSITIONS:
@@ -340,11 +315,9 @@ def buy_token(data, token):
             and trade.get("action") == "SELL"
         ):
             try:
-                sold_at = datetime.fromisoformat(
-                    trade["time"]
-                )
+                sold_at = datetime.fromisoformat(trade["time"])
 
-if sold_at.tzinfo is None:
+                if sold_at.tzinfo is None:
                     sold_at = sold_at.replace(
                         tzinfo=timezone.utc
                     )
@@ -385,13 +358,7 @@ if sold_at.tzinfo is None:
 
     if reasons:
         for reason in reasons:
-            print(
-                "BUY REJECTED:",
-                symbol,
-                "| Reason:",
-                reason
-            )
-
+            print("BUY REJECTED:", symbol, "| Reason:", reason)
         return
 
     cost = required_cash
@@ -417,12 +384,7 @@ if sold_at.tzinfo is None:
         "fee": round(cost - TRADE_AMOUNT, 4)
     })
 
-    print(
-        "PAPER BUY:",
-        symbol,
-        "| Amount:",
-        TRADE_AMOUNT
-    )
+    print("PAPER BUY:", symbol, "| Amount:", TRADE_AMOUNT)
 
 
 def check_positions(data):
@@ -434,7 +396,6 @@ def check_positions(data):
             continue
 
         position = data["positions"][address]
-
         entry = number(position.get("entry_price"))
         quantity = number(position.get("quantity"))
         invested = number(position.get("invested"))
@@ -443,7 +404,6 @@ def check_positions(data):
             continue
 
         position["last_price"] = token["price"]
-
         change = ((token["price"] - entry) / entry) * 100
 
         print(
@@ -485,26 +445,22 @@ def check_positions(data):
 
 def run_once():
     data = load_data()
-
     setup_daily_limit(data)
 
     print("\n================================")
     print(" SOLANA AI PAPER TRADING BOT")
     print("================================")
-
     print("MODE: PAPER TRADING ONLY")
     print("No real wallet or real orders are used.")
 
     check_positions(data)
-
     tokens = get_tokens()
 
     print("Tokens discovered:", len(tokens))
 
     if not tokens:
         print("No tokens returned. Skipping BUY scan.")
-
-else:
+    else:
         for item in tokens[:MAX_TOKENS_PER_SCAN]:
             address = item.get("tokenAddress")
 
@@ -526,36 +482,20 @@ else:
             )
 
             buy_token(data, token)
-
             time.sleep(0.2)
 
     data["last_scan"] = now()
-
     save_data(data)
 
     print("\n========== SUMMARY ==========")
-
     print("Balance:", round(data["balance"], 2))
-
-    print(
-        "Portfolio equity:",
-        round(portfolio_value(data), 2)
-    )
-
+    print("Portfolio equity:", round(portfolio_value(data), 2))
     print("Open positions:", len(data["positions"]))
-
     print("Today's BUY:", daily_buys(data))
-
-    print(
-        "Daily loss:",
-        round(daily_loss_percent(data), 2),
-        "%"
-    )
-
+    print("Daily loss:", round(daily_loss_percent(data), 2), "%")
     print("Total trades:", len(data["trades"]))
-
     print("Scan completed.")
 
 
-if name == "main":
-    run_once()          
+if __name__ == "__main__":
+    run_once()
