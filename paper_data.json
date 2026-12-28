@@ -1,5 +1,5 @@
 {
-    "balance": 963.1202193836863,
+    "balance": 938.0577193836863,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1349,10 +1349,27 @@
             "amount": 23.2277,
             "fee": 0.0582,
             "profit": -1.8348
+        },
+        {
+            "time": "2026-12-28T08:56:17.307641+00:00",
+            "address": "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump",
+            "symbol": "HUSS",
+            "action": "BUY",
+            "price": 0.0003878,
+            "amount": 25.0,
+            "fee": 0.0625
         }
     ],
-    "positions": {},
-    "last_scan": "2026-12-28T07:57:56.323565+00:00",
+    "positions": {
+        "3umHFkiMHyphCkLxtbf8Aabie8r5hxn86QeBAovTpump": {
+            "symbol": "HUSS",
+            "entry_price": 0.0003878,
+            "last_price": 0.0003878,
+            "quantity": 64466.21970087674,
+            "invested": 25.0625
+        }
+    },
+    "last_scan": "2026-12-28T08:56:22.594468+00:00",
     "daily_date": "2026-12-28",
     "daily_start_equity": 963.1202193836863
 }
