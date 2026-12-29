@@ -1,5 +1,5 @@
 {
-    "balance": 935.537975560504,
+    "balance": 963.8398658044065,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1415,18 +1415,20 @@
             "price": 7.175e-05,
             "amount": 25.0,
             "fee": 0.0625
+        },
+        {
+            "time": "2026-12-29T07:58:27.687218+00:00",
+            "symbol": "ADPT",
+            "address": "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump",
+            "action": "SELL",
+            "price": 8.143e-05,
+            "amount": 28.3019,
+            "fee": 0.0709,
+            "profit": 3.2394
         }
     ],
-    "positions": {
-        "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump": {
-            "symbol": "ADPT",
-            "entry_price": 7.175e-05,
-            "last_price": 7.228e-05,
-            "quantity": 348432.0557491289,
-            "invested": 25.0625
-        }
-    },
-    "last_scan": "2026-12-29T06:48:36.013927+00:00",
+    "positions": {},
+    "last_scan": "2026-12-29T07:58:33.592184+00:00",
     "daily_date": "2026-12-29",
     "daily_start_equity": 964.1523174479213
 }
