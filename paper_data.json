@@ -1421,12 +1421,12 @@
         "9PYSXuv2ovZLRA3KWxBtHGNCThsBEYgkiEbVJXpApump": {
             "symbol": "ADPT",
             "entry_price": 7.175e-05,
-            "last_price": 7.175e-05,
+            "last_price": 7.228e-05,
             "quantity": 348432.0557491289,
             "invested": 25.0625
         }
     },
-    "last_scan": "2026-12-29T05:25:54.072426+00:00",
+    "last_scan": "2026-12-29T06:48:36.013927+00:00",
     "daily_date": "2026-12-29",
     "daily_start_equity": 964.1523174479213
 }
