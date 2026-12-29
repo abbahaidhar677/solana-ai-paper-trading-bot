@@ -1,5 +1,5 @@
 {
-    "balance": 964.1523174479213,
+    "balance": 939.0898174479213,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1387,10 +1387,27 @@
             "amount": 28.3545,
             "fee": 0.0711,
             "profit": 3.292
+        },
+        {
+            "time": "2026-12-29T01:38:40.593708+00:00",
+            "address": "CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ",
+            "symbol": "SQUEEZE",
+            "action": "BUY",
+            "price": 0.0001208,
+            "amount": 25.0,
+            "fee": 0.0625
         }
     ],
-    "positions": {},
-    "last_scan": "2026-12-28T23:59:07.162819+00:00",
-    "daily_date": "2026-12-28",
-    "daily_start_equity": 963.1202193836863
+    "positions": {
+        "CN7oLbk8j6ANdbZ2yoTC9w2BPU74r11jhkZimka6DtUQ": {
+            "symbol": "SQUEEZE",
+            "entry_price": 0.0001208,
+            "last_price": 0.0001208,
+            "quantity": 206953.64238410597,
+            "invested": 25.0625
+        }
+    },
+    "last_scan": "2026-12-29T01:38:44.821300+00:00",
+    "daily_date": "2026-12-29",
+    "daily_start_equity": 964.1523174479213
 }
