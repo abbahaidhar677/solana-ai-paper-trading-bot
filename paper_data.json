@@ -1459,12 +1459,12 @@
         "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump": {
             "symbol": "USFF",
             "entry_price": 0.4712,
-            "last_price": 0.4758,
+            "last_price": 0.4811,
             "quantity": 53.05602716468591,
             "invested": 25.0625
         }
     },
-    "last_scan": "2026-12-30T16:28:13.533773+00:00",
+    "last_scan": "2026-12-30T17:15:40.840640+00:00",
     "daily_date": "2026-12-30",
     "daily_start_equity": 963.8398658044065
 }
