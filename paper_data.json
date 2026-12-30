@@ -1440,12 +1440,12 @@
         "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump": {
             "symbol": "PEPEF",
             "entry_price": 0.0001026,
-            "last_price": 0.0001026,
+            "last_price": 0.0001055,
             "quantity": 243664.71734892786,
             "invested": 25.0625
         }
     },
-    "last_scan": "2026-12-30T05:26:12.467626+00:00",
+    "last_scan": "2026-12-30T06:18:30.156875+00:00",
     "daily_date": "2026-12-30",
     "daily_start_equity": 963.8398658044065
 }
