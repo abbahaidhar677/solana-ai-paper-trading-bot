@@ -1,5 +1,5 @@
 {
-    "balance": 935.8353519155175,
+    "balance": 963.8847470768079,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1453,18 +1453,20 @@
             "price": 0.4712,
             "amount": 25.0,
             "fee": 0.0625
+        },
+        {
+            "time": "2026-12-30T23:00:49.844551+00:00",
+            "symbol": "USFF",
+            "address": "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump",
+            "action": "SELL",
+            "price": 0.53,
+            "amount": 28.0494,
+            "fee": 0.0703,
+            "profit": 2.9869
         }
     ],
-    "positions": {
-        "BS7M2GuVn4NhuhR4uTwAEMeyNNh4uht2Yawcqurspump": {
-            "symbol": "USFF",
-            "entry_price": 0.4712,
-            "last_price": 0.5244,
-            "quantity": 53.05602716468591,
-            "invested": 25.0625
-        }
-    },
-    "last_scan": "2026-12-30T22:24:13.496153+00:00",
+    "positions": {},
+    "last_scan": "2026-12-30T23:00:56.624059+00:00",
     "daily_date": "2026-12-30",
     "daily_start_equity": 963.8398658044065
 }
