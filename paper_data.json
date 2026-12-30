@@ -1,5 +1,5 @@
 {
-    "balance": 938.7773658044065,
+    "balance": 960.8978519155175,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1434,18 +1434,20 @@
             "price": 0.0001026,
             "amount": 25.0,
             "fee": 0.0625
+        },
+        {
+            "time": "2026-12-30T09:19:52.322485+00:00",
+            "symbol": "PEPEF",
+            "address": "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump",
+            "action": "SELL",
+            "price": 9.101e-05,
+            "amount": 22.1205,
+            "fee": 0.0554,
+            "profit": -2.942
         }
     ],
-    "positions": {
-        "4MLajWrjsCSuDf5WJhEFyzPSw6MwDcd5AFHHwiVfpump": {
-            "symbol": "PEPEF",
-            "entry_price": 0.0001026,
-            "last_price": 0.0001077,
-            "quantity": 243664.71734892786,
-            "invested": 25.0625
-        }
-    },
-    "last_scan": "2026-12-30T08:31:01.099288+00:00",
+    "positions": {},
+    "last_scan": "2026-12-30T09:19:58.641370+00:00",
     "daily_date": "2026-12-30",
     "daily_start_equity": 963.8398658044065
 }
