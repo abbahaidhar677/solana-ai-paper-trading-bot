@@ -1,5 +1,5 @@
 {
-    "balance": 931.5161045266647,
+    "balance": 970.0814617378353,
     "trades": [
         {
             "time": "2026-12-23T21:54:22.182709+00:00",
@@ -1491,18 +1491,20 @@
             "price": 5.228e-05,
             "amount": 25.0,
             "fee": 0.0625
+        },
+        {
+            "time": "2026-12-31T15:17:22.887389+00:00",
+            "symbol": "VOXOL",
+            "address": "VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK",
+            "action": "SELL",
+            "price": 8.085e-05,
+            "amount": 38.5654,
+            "fee": 0.0967,
+            "profit": 13.5029
         }
     ],
-    "positions": {
-        "VoxoLuQ4mHSKaMzbcTNNYMY8nAArVgz7cqN6Yh7jVaK": {
-            "symbol": "VOXOL",
-            "entry_price": 5.228e-05,
-            "last_price": 5.228e-05,
-            "quantity": 478194.3381790359,
-            "invested": 25.0625
-        }
-    },
-    "last_scan": "2026-12-31T14:28:10.937911+00:00",
+    "positions": {},
+    "last_scan": "2026-12-31T15:17:28.601822+00:00",
     "daily_date": "2026-12-31",
     "daily_start_equity": 963.8847470768079
 }
